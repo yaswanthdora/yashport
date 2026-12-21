@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#f6f8fa"/>
+  <rect width="640" height="236" fill="#14213d"/>
+  <rect x="34" y="28" width="24" height="24" rx="6" fill="#2b4eff"/>
+  <rect x="70" y="34" width="66" height="11" rx="5.5" fill="#f6f8fa"/>
+  <rect x="420" y="35" width="44" height="9" rx="4.5" fill="#a3b1cb"/>
+  <rect x="480" y="35" width="44" height="9" rx="4.5" fill="#a3b1cb"/>
+  <rect x="548" y="26" width="62" height="28" rx="8" fill="#2b4eff"/>
+  <rect x="34" y="92" width="300" height="22" rx="8" fill="#f6f8fa"/>
+  <rect x="34" y="126" width="240" height="22" rx="8" fill="#f6f8fa"/>
+  <rect x="34" y="168" width="222" height="9" rx="4.5" fill="#a3b1cb"/>
+  <rect x="34" y="188" width="180" height="9" rx="4.5" fill="#a3b1cb"/>
+  <rect x="34" y="216" width="88" height="10" rx="5" fill="#f2a900"/>
+  <circle cx="472" cy="138" r="78" fill="#2b4eff"/>
+  <circle cx="516" cy="104" r="34" fill="#f2a900"/>
+  <rect x="428" y="128" width="92" height="78" rx="14" fill="#f6f8fa" transform="rotate(-8 474 167)"/>
+  <rect x="446" y="148" width="56" height="8" rx="4" fill="#14213d" transform="rotate(-8 474 152)"/>
+  <rect x="446" y="166" width="36" height="8" rx="4" fill="#2b4eff" transform="rotate(-8 464 170)"/>
+  <rect x="34" y="268" width="176" height="100" rx="14" fill="#e8edf2" stroke="#c3ccd8" stroke-width="2"/>
+  <circle cx="62" cy="300" r="13" fill="#2b4eff"/>
+  <rect x="62" y="328" width="100" height="8" rx="4" fill="#14213d"/>
+  <rect x="62" y="344" width="76" height="7" rx="3.5" fill="#4d5b73"/>
+  <rect x="232" y="268" width="176" height="100" rx="14" fill="#e8edf2" stroke="#c3ccd8" stroke-width="2"/>
+  <circle cx="260" cy="300" r="13" fill="#f2a900"/>
+  <rect x="260" y="328" width="104" height="8" rx="4" fill="#14213d"/>
+  <rect x="260" y="344" width="70" height="7" rx="3.5" fill="#4d5b73"/>
+  <rect x="430" y="268" width="176" height="100" rx="14" fill="#e8edf2" stroke="#c3ccd8" stroke-width="2"/>
+  <circle cx="458" cy="300" r="13" fill="#14213d"/>
+  <rect x="458" y="328" width="96" height="8" rx="4" fill="#14213d"/>
+  <rect x="458" y="344" width="82" height="7" rx="3.5" fill="#4d5b73"/>
+</svg>

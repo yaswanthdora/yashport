@@ -1,0 +1,31 @@
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(2rem, 5vw, 4.5rem);
+  row-gap: 2.5rem;
+}
+
+.skills__group {
+  min-width: 0;
+}
+
+.skills__group-title {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.skills__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+@media (max-width: 44rem) {
+  .skills__grid {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 2.1rem;
+  }
+}

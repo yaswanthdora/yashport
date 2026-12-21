@@ -1,0 +1,10 @@
+.site-footer {
+  padding-block: 1.9rem 2.3rem;
+  border-top: 1px solid var(--border);
+}
+
+.site-footer__text {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}

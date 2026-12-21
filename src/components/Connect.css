@@ -1,0 +1,61 @@
+.connect__lead {
+  max-width: 38rem;
+  color: var(--muted);
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.connect__email {
+  display: inline-block;
+  max-width: 100%;
+  margin-top: 1.5rem;
+  color: var(--text);
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 6vw, 4.75rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.04;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: clamp(2px, 0.32vw, 4px);
+  text-underline-offset: 0.14em;
+}
+
+.connect__email:hover {
+  color: var(--accent);
+}
+
+.connect__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem 1rem;
+  margin-top: clamp(2.25rem, 4.5vw, 3.25rem);
+}
+
+.connect__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.9rem;
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-button);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.connect__link:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.connect__arrow {
+  color: var(--accent);
+  font-size: 1.05em;
+  line-height: 1;
+}

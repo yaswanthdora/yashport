@@ -9,11 +9,11 @@ export const CONFIG = {
   name: 'Muddada Yaswanth Dora',
 
   // TODO: replace with your real email address.
-  email: 'hello@example.com',
+  email: 'muddadamyaswanthdora@gmail.com',
 
   // TODO: replace with your GitHub and LinkedIn profile URLs.
-  github: 'https://github.com/your-username',
-  linkedin: 'https://www.linkedin.com/in/your-username',
+  github: 'https://github.com/yaswanthdora',
+  linkedin: 'https://www.linkedin.com/in/m-yaswanth-dora-99b4523b2',
 
   // Your profile photograph in the About section. Save it as
   // public/images/profile.jpg; a fallback shows if the file is missing.

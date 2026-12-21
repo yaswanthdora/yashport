@@ -138,6 +138,12 @@ button {
   font-size: clamp(2.4rem, 5vw, 3.9rem);
 }
 
+.section-loading {
+  color: var(--muted);
+  font-size: 1.03rem;
+  line-height: 1.62;
+}
+
 .chip {
   display: inline-flex;
   align-items: center;

@@ -24,22 +24,71 @@ export const THEME_COLORS = {
 };
 
 const DARK_QUERY = '(prefers-color-scheme: dark)';
+const STORAGE_KEY = 'theme';
 
-const getInitialTheme = () =>
+const listeners = new Set();
+
+function getStoredTheme() {
+  try {
+    const saved = window.localStorage.getItem(STORAGE_KEY);
+    return saved === 'light' || saved === 'dark' ? saved : null;
+  } catch {
+    return null;
+  }
+}
+
+const getDeviceTheme = () =>
   typeof window !== 'undefined' && window.matchMedia?.(DARK_QUERY).matches ? 'dark' : 'light';
 
-// Tracks the OS color scheme and updates when the user switches it.
+const getInitialTheme = () => getStoredTheme() ?? getDeviceTheme();
+
+let currentTheme = getInitialTheme();
+
+function applyTheme(theme) {
+  currentTheme = theme;
+  if (typeof document !== 'undefined') {
+    document.documentElement.dataset.theme = theme;
+  }
+}
+
+applyTheme(currentTheme);
+
+function setTheme(theme) {
+  applyTheme(theme);
+  listeners.forEach((listener) => listener(theme));
+}
+
+// Saves the user's choice and switches to the other theme.
+export function toggleTheme() {
+  const next = currentTheme === 'dark' ? 'light' : 'dark';
+  try {
+    window.localStorage.setItem(STORAGE_KEY, next);
+  } catch {
+    // Storage can be blocked; the theme still changes for this visit.
+  }
+  setTheme(next);
+}
+
+// Tracks the saved choice, or the OS color scheme when there is no saved choice.
 export function useTheme() {
-  const [theme, setTheme] = useState(getInitialTheme);
+  const [theme, setThemeState] = useState(currentTheme);
 
   useEffect(() => {
-    const mediaQuery = window.matchMedia(DARK_QUERY);
-    const handleChange = (event) => setTheme(event.matches ? 'dark' : 'light');
+    listeners.add(setThemeState);
+    setThemeState(currentTheme);
 
-    handleChange(mediaQuery);
+    const mediaQuery = window.matchMedia(DARK_QUERY);
+    const handleChange = (event) => {
+      if (getStoredTheme()) return;
+      setTheme(event.matches ? 'dark' : 'light');
+    };
+
     mediaQuery.addEventListener('change', handleChange);
-    return () => mediaQuery.removeEventListener('change', handleChange);
+    return () => {
+      listeners.delete(setThemeState);
+      mediaQuery.removeEventListener('change', handleChange);
+    };
   }, []);
 
-  return { theme, colors: THEME_COLORS[theme] };
+  return { theme, colors: THEME_COLORS[theme], toggleTheme };
 }

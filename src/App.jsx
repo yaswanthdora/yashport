@@ -1,32 +1,27 @@
-import About from './components/About.jsx';
-import Connect from './components/Connect.jsx';
-import Footer from './components/Footer.jsx';
-import Header from './components/Header.jsx';
-import Hero from './components/Hero.jsx';
-import Projects from './components/Projects.jsx';
-import Skills from './components/Skills.jsx';
-import { useTheme } from './theme.js';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import ProtectedRoute from './components/ProtectedRoute.jsx';
+import { AuthProvider } from './context/AuthContext.jsx';
+import Admin from './pages/Admin.jsx';
+import Home from './pages/Home.jsx';
+import Login from './pages/Login.jsx';
 
 export default function App() {
-  const { colors } = useTheme();
-
   return (
-    <div id="top" className="site">
-      <a className="skip-link" href="#main-content">
-        Skip to content
-      </a>
-
-      <Header />
-
-      <main id="main-content">
-        <Hero colors={colors} />
-        <About />
-        <Skills />
-        <Projects />
-        <Connect />
-      </main>
-
-      <Footer />
-    </div>
+    <BrowserRouter>
+      <AuthProvider>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/login" element={<Login />} />
+          <Route
+            path="/admin"
+            element={
+              <ProtectedRoute>
+                <Admin />
+              </ProtectedRoute>
+            }
+          />
+        </Routes>
+      </AuthProvider>
+    </BrowserRouter>
   );
 }

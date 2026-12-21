@@ -149,27 +149,6 @@
   cursor: not-allowed;
 }
 
-.admin-account {
-  margin-top: 1.5rem;
-  color: var(--muted);
-}
-
-.admin-account strong {
-  color: var(--text);
-  overflow-wrap: anywhere;
-}
-
-.admin-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 1.5rem;
-}
-
-.admin-actions__button {
-  min-width: 9rem;
-}
-
 @media (max-width: 23.5rem) {
   .auth-header__brand {
     font-size: 1.15rem;
